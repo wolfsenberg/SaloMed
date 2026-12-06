@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/header-dark.png">
-    <img src="docs/assets/brand/header-light.png" alt="SaloMed" width="420">
+    <img src="docs/assets/brand/header-light.png" alt="SaloMed" width="300">
   </picture>
 </p>
 
