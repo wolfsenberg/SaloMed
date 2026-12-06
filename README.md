@@ -1,8 +1,42 @@
-# SaloMed: Your Health Alkansya (Health Piggy Bank)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/header-dark.png">
+    <img src="docs/assets/brand/header-light.png" alt="SaloMed" width="420">
+  </picture>
+</p>
+
+---
+
+<h2 align="center">SaloMed: Your Health Alkansya (Health Piggy Bank)</h2>
+
+<p align="center">
+  A Stellar-powered health piggy bank for Filipino families to save for healthcare, send health padala, and pay approved providers with health-dedicated funds.
+</p>
+
+<p align="center">
+  <a href="frontend/package.json"><img src="https://img.shields.io/badge/frontend-Next.js-2563eb?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Frontend: Next.js" height="20"></a>
+  <a href="backend/requirements.txt"><img src="https://img.shields.io/badge/backend-FastAPI-2563eb?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="Backend: FastAPI" height="20"></a>
+  <a href="contracts/"><img src="https://img.shields.io/badge/blockchain-Stellar-2563eb?style=flat-square&amp;logo=stellar&amp;logoColor=white" alt="Blockchain: Stellar" height="20"></a>
+  <a href="docker-compose.yml"><img src="https://img.shields.io/badge/devops-Docker-2563eb?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="DevOps: Docker" height="20"></a>
+</p>
+
+<div align="center">
 
 [![SaloMed CI/CD Pipeline](https://github.com/wolfsenberg/SaloMed/actions/workflows/ci.yml/badge.svg)](https://github.com/wolfsenberg/SaloMed/actions/workflows/ci.yml)
 [![Stellar Network](https://img.shields.io/badge/Stellar-Testnet-blue)](https://stellar.expert/explorer/testnet)
 [![APAC Stellar Hackathon](https://img.shields.io/badge/APAC%20Stellar%20Hackathon-Local%20Finance%20%26%20Real%20World%20Access-blue)](#requirements-detail)
+
+</div>
+
+<p align="center">
+  <a href="#key-features">Features</a> ·
+  <a href="https://salomedhealthalkansya.vercel.app/">Demo</a> ·
+  <a href="DEPLOY.md">Deployment</a> ·
+  <a href="#setup">Getting started</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#problem">Project background</a> ·
+  <a href="#team-and-ability-to-continue">Team</a>
+</p>
 
 ## Problem
 
