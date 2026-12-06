@@ -120,9 +120,30 @@ These are not extra gimmicks. They show that the product can support the real ac
 
 ## Screenshots
 
-**Desktop:** <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/098ab773-4a4d-43bc-807a-e1629ec0deae" />
+Existing SaloMed desktop and mobile screenshots. Click a preview to open the full image.
 
-**Mobile:** <img width="360" height="612" alt="SaloMed mobile app" src="https://github.com/user-attachments/assets/8ccbb16e-ed33-430b-ad32-c5c25257c470" />
+<table>
+  <thead>
+    <tr>
+      <th width="50%">Desktop</th>
+      <th width="50%">Mobile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://github.com/user-attachments/assets/098ab773-4a4d-43bc-807a-e1629ec0deae">
+          <img src="https://github.com/user-attachments/assets/098ab773-4a4d-43bc-807a-e1629ec0deae" alt="SaloMed desktop health vault with funding options and SaloPoints" height="250">
+        </a>
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://github.com/user-attachments/assets/8ccbb16e-ed33-430b-ad32-c5c25257c470">
+          <img src="https://github.com/user-attachments/assets/8ccbb16e-ed33-430b-ad32-c5c25257c470" alt="SaloMed mobile app showing the health vault and bottom navigation" height="250">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Demo
 
