@@ -1,11 +1,11 @@
-<h1 align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/lockup-dark.png">
     <img src="docs/assets/brand/lockup-light.png" alt="SaloMed" width="420">
   </picture>
-</h1>
+</p>
 
-<p align="center">SaloMed: Your Health Alkansya (Health Piggy Bank)</p>
+# SaloMed: Your Health Alkansya (Health Piggy Bank)
 
 <p align="center">Protected health savings and family remittances for healthcare in the Philippines.</p>
 
@@ -29,9 +29,6 @@
   <a href="#problem">Background</a>
 </p>
 
-<details>
-<summary>All sections</summary>
-
 ## Table of Contents
 
 * [Key Features](#key-features)
@@ -47,8 +44,6 @@
 * [Demo Flow](#demo-flow)
 * [Escrow Lifecycle](#escrow-lifecycle)
 * [Setup](#setup)
-
-</details>
 
 ## Solution
 
@@ -126,8 +121,6 @@ Existing app captures reused from this repository's original README, with the or
 | Health vault · desktop | Health vault · mobile |
 | --- | --- |
 | [<img src="docs/assets/screenshots/desktop.png" alt="Desktop health vault with PHP balance, funding options, SaloPoints and sidebar navigation" width="400">](docs/assets/screenshots/desktop.png) | [<img src="docs/assets/screenshots/mobile.png" alt="Mobile health vault with PHP balance, funding options, SaloPoints and bottom navigation" width="200">](docs/assets/screenshots/mobile.png) |
-
-Additional workflow captures are pending: the browser automation host was unavailable, and native browser access timed out waiting for approval. These two existing captures show the vault at desktop and mobile sizes; they do not represent four distinct screens. The original screenshots, banner and deployment evidence remain below the overview and in the smart contract section.
 
 ## Setup
 
@@ -374,5 +367,7 @@ Key improvements already made from review and testing:
 3. **Provider and admin visibility:** transaction details, provider portal, and admin Salo review flows were added to reduce operational gaps.
 4. **More polished UX:** onboarding, top up modals, history cards, transaction details, and language behavior were refined for demo clarity.
 5. **Deployment readiness:** Render, Vercel, PostgreSQL, and GitHub Actions workflows were aligned for a stable hackathon deployment.
+
+---
 
 *SaloMed: Pondong protektado, kalusugan mo'y salo.*
