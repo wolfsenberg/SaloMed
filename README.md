@@ -29,8 +29,11 @@
 </div>
 
 <p align="center">
+  <a href="#problem">Problem</a> ·
+  <a href="#solution">Solution</a> ·
   <a href="#key-features">Features</a> ·
-  <a href="https://salomedhealthalkansya.vercel.app/">Demo</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#demo">Demo</a> ·
   <a href="DEPLOY.md">Deployment</a> ·
   <a href="#setup">Getting started</a> ·
   <a href="#tech-stack">Tech stack</a> ·
@@ -67,30 +70,6 @@ SaloMed lets ordinary people benefit from blockchain without forcing them to thi
 Starting in the Philippines, SaloMed uses a PDAX-oriented InstaPay flow with live PHP-to-XLM conversion to show how local bank funding can move into a Stellar-powered health vault. The same model can extend to other markets where families rely on remittances and pay heavily out of pocket for care.
 
 <img width="6400" height="2400" alt="SaloMed banner" src="https://github.com/user-attachments/assets/aef0d074-76c7-4bd5-82eb-9bedeb4f9ac4" />
-
-**Desktop:** <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/098ab773-4a4d-43bc-807a-e1629ec0deae" />
-
-**Mobile:** <img width="360" height="612" alt="SaloMed mobile app" src="https://github.com/user-attachments/assets/8ccbb16e-ed33-430b-ad32-c5c25257c470" />
-
-**Live App:** [https://salomedhealthalkansya.vercel.app/](https://salomedhealthalkansya.vercel.app/)
-
-**Video Demo:** [Youtube](https://youtu.be/Ffhxy5X5uNo?si=reRsw6YSAH5wKYt7)
-
-## Table of Contents
-
-* [Key Features](#key-features)
-* [The Vision](#the-vision)
-* [Why SaloMed Wins](#why-salomed-wins)
-* [Tech Stack](#tech-stack)
-* [Smart Contract](#smart-contract)
-* [How Stellar Powers SaloMed](#how-stellar-powers-salomed)
-* [Architecture and Structure](#architecture-and-structure)
-* [CI/CD Pipeline](#cicd-pipeline)
-* [Requirements Detail](#requirements-detail)
-* [User Feedback and Improvement Phase](#user-feedback-and-improvement-phase)
-* [Demo Flow](#demo-flow)
-* [Escrow Lifecycle](#escrow-lifecycle)
-* [Setup](#setup)
 
 ## Key Features
 
@@ -138,6 +117,55 @@ To prove the workflow beyond the patient screen, SaloMed includes separate opera
 * **Admin Console:** SaloMed reviewers can manage Salo support requests across users.
 
 These are not extra gimmicks. They show that the product can support the real actors in a healthcare finance network: patients, family senders, providers, and SaloMed operators.
+
+## Screenshots
+
+Existing SaloMed desktop and mobile screenshots. Click a preview to open the full image.
+
+<table>
+  <thead>
+    <tr>
+      <th width="50%">Desktop</th>
+      <th width="50%">Mobile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://github.com/user-attachments/assets/098ab773-4a4d-43bc-807a-e1629ec0deae">
+          <img src="https://github.com/user-attachments/assets/098ab773-4a4d-43bc-807a-e1629ec0deae" alt="SaloMed desktop health vault with funding options and SaloPoints" height="250">
+        </a>
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://github.com/user-attachments/assets/8ccbb16e-ed33-430b-ad32-c5c25257c470">
+          <img src="https://github.com/user-attachments/assets/8ccbb16e-ed33-430b-ad32-c5c25257c470" alt="SaloMed mobile app showing the health vault and bottom navigation" height="250">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## Demo
+
+**Live App:** [https://salomedhealthalkansya.vercel.app/](https://salomedhealthalkansya.vercel.app/)
+
+**Video Demo:** [Youtube](https://youtu.be/Ffhxy5X5uNo?si=reRsw6YSAH5wKYt7)
+
+## Table of Contents
+
+* [Key Features](#key-features)
+* [The Vision](#the-vision)
+* [Why SaloMed Wins](#why-salomed-wins)
+* [Tech Stack](#tech-stack)
+* [Smart Contract](#smart-contract)
+* [How Stellar Powers SaloMed](#how-stellar-powers-salomed)
+* [Architecture and Structure](#architecture-and-structure)
+* [CI/CD Pipeline](#cicd-pipeline)
+* [Requirements Detail](#requirements-detail)
+* [User Feedback and Improvement Phase](#user-feedback-and-improvement-phase)
+* [Demo Flow](#demo-flow)
+* [Escrow Lifecycle](#escrow-lifecycle)
+* [Setup](#setup)
 
 ## The Vision
 
