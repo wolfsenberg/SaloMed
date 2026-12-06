@@ -1,24 +1,54 @@
-# SaloMed: Your Health Alkansya (Health Piggy Bank)
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/lockup-dark.png">
+    <img src="docs/assets/brand/lockup-light.png" alt="SaloMed" width="420">
+  </picture>
+</h1>
+
+<p align="center">SaloMed: Your Health Alkansya (Health Piggy Bank)</p>
+
+<p align="center">Protected health savings and family remittances for healthcare in the Philippines.</p>
+
+<div align="center">
 
 [![SaloMed CI/CD Pipeline](https://github.com/wolfsenberg/SaloMed/actions/workflows/ci.yml/badge.svg)](https://github.com/wolfsenberg/SaloMed/actions/workflows/ci.yml)
 [![Stellar Network](https://img.shields.io/badge/Stellar-Testnet-blue)](https://stellar.expert/explorer/testnet)
 [![APAC Stellar Hackathon](https://img.shields.io/badge/APAC%20Stellar%20Hackathon-Local%20Finance%20%26%20Real%20World%20Access-blue)](#requirements-detail)
 
-## Problem
+[![Next.js 14](https://img.shields.io/badge/Next.js-14-2563eb?style=flat-square&labelColor=555555)](frontend/package.json)
+[![Soroban · Rust](https://img.shields.io/badge/Soroban-Rust-2563eb?style=flat-square&labelColor=555555)](contracts/)
 
-**"Ang sakit na nga, mas masakit pa sa bulsa." (Being sick already hurts, and it hurts even more financially.)**
+</div>
 
-For many Filipino families, the pain of illness starts before the diagnosis. It starts when money meant for medicine is slowly pulled into groceries, bills, urgent favors, school needs, and daily survival, until a real medical emergency arrives and there is nothing left to use.
+<p align="center">
+  <a href="#solution">Overview</a> ·
+  <a href="#key-features">Features</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#setup">Setup</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#problem">Background</a>
+</p>
 
-In the Philippines, this is not rare. Only 3 in 10 adults have enough savings to survive a financial shock (BSP, 2025). In Q4 2024, just 25.6% of families reported having any money left to save at all (BSP). Healthcare is paid directly from household cash, and when that cash runs out, families borrow.
+<details>
+<summary>All sections</summary>
 
-Out-of-pocket payments still account for 44.4% of total health expenditure in the Philippines (DOH National Health Accounts, 2023), and many families fall back on borrowing when hospital costs exceed what they saved. One illness becomes two crises: medical and financial.
+## Table of Contents
 
-SaloMed exists for that moment: when a family tried to prepare, but the money did not stay protected for health.
+* [Key Features](#key-features)
+* [The Vision](#the-vision)
+* [Why SaloMed Wins](#why-salomed-wins)
+* [Tech Stack](#tech-stack)
+* [Smart Contract](#smart-contract)
+* [How Stellar Powers SaloMed](#how-stellar-powers-salomed)
+* [Architecture and Structure](#architecture-and-structure)
+* [CI/CD Pipeline](#cicd-pipeline)
+* [Requirements Detail](#requirements-detail)
+* [User Feedback and Improvement Phase](#user-feedback-and-improvement-phase)
+* [Demo Flow](#demo-flow)
+* [Escrow Lifecycle](#escrow-lifecycle)
+* [Setup](#setup)
 
-Remittances carry the same pain. In 2024, 2.19 million Overseas Filipino Workers (OFWs) sent a record $38.34 billion home (PSA/BSP). A parent abroad may send money for medicine. A sibling in Manila may send money for a checkup. But once the money arrives, there is no reliable proof that it was actually used for healthcare. **"Pampa-checkup sana, pero nagastos sa iba." (It was meant for a checkup, but it was spent elsewhere.)**
-
-No mainstream wallet treats health money differently from everyday money. SaloMed starts in the Philippines, but the problem is universal: any family in a high-remittance, high-out-of-pocket healthcare market needs money that is easy to fund, easy to send, easy to use at real providers, and reserved for medical use.
+</details>
 
 ## Solution
 
@@ -41,22 +71,6 @@ Starting in the Philippines, SaloMed uses a PDAX-oriented InstaPay flow with liv
 **Live App:** [https://salomedhealthalkansya.vercel.app/](https://salomedhealthalkansya.vercel.app/)
 
 **Video Demo:** [Youtube](https://youtu.be/Ffhxy5X5uNo?si=reRsw6YSAH5wKYt7)
-
-## Table of Contents
-
-* [Key Features](#key-features)
-* [The Vision](#the-vision)
-* [Why SaloMed Wins](#why-salomed-wins)
-* [Tech Stack](#tech-stack)
-* [Smart Contract](#smart-contract)
-* [How Stellar Powers SaloMed](#how-stellar-powers-salomed)
-* [Architecture and Structure](#architecture-and-structure)
-* [CI/CD Pipeline](#cicd-pipeline)
-* [Requirements Detail](#requirements-detail)
-* [User Feedback and Improvement Phase](#user-feedback-and-improvement-phase)
-* [Demo Flow](#demo-flow)
-* [Escrow Lifecycle](#escrow-lifecycle)
-* [Setup](#setup)
 
 ## Key Features
 
@@ -105,40 +119,49 @@ To prove the workflow beyond the patient screen, SaloMed includes separate opera
 
 These are not extra gimmicks. They show that the product can support the real actors in a healthcare finance network: patients, family senders, providers, and SaloMed operators.
 
-## The Vision
+## Screenshots
 
-SaloMed starts in the Philippines because the pain is obvious: high out-of-pocket healthcare costs, strong family remittance behavior, and a familiar e-wallet culture. But the deeper problem is not uniquely Filipino.
+Existing app captures reused from this repository's original README, with the original desktop and mobile aspect ratios preserved. Their capture environment (live or local) was not recorded. Click a preview to open the full image.
 
-Across APAC and other emerging markets, families face the same pattern: limited savings, medical bills paid directly from household cash, relatives sending support from far away, and no guarantee that health money stays reserved for health.
+| Health vault · desktop | Health vault · mobile |
+| --- | --- |
+| [<img src="docs/assets/screenshots/desktop.png" alt="Desktop health vault with PHP balance, funding options, SaloPoints and sidebar navigation" width="400">](docs/assets/screenshots/desktop.png) | [<img src="docs/assets/screenshots/mobile.png" alt="Mobile health vault with PHP balance, funding options, SaloPoints and bottom navigation" width="200">](docs/assets/screenshots/mobile.png) |
 
-The first users are:
+Additional workflow captures are pending: the browser automation host was unavailable, and native browser access timed out waiting for approval. These two existing captures show the vault at desktop and mobile sizes; they do not represent four distinct screens. The original screenshots, banner and deployment evidence remain below the overview and in the smart contract section.
 
-* **Family savers** who want a health fund that cannot be casually drained.
-* **OFWs and family supporters** who send money home for medical needs and want proof it stays dedicated to healthcare.
-* **Hospitals, clinics, and pharmacies** that benefit when patients arrive with pre-funded, settlement-ready health wallets.
+## Setup
 
-SaloMed's long-term vision is to become a local finance access layer for purpose-bound healthcare money:
+### Smart Contract
 
-* personal and family health savings,
-* domestic and cross-border healthcare remittances,
-* hospital, clinic, and pharmacy payment networks,
-* employer and community health support,
-* transparent medical aid distribution,
-* regulated short-term gap funding for approved health expenses.
+```bash
+cd contracts/salomed
+cargo test --release
+cargo build --target wasm32v1-none --release
+```
 
-The first market is the Philippines. The problem is universal.
+### Frontend
 
-## Why SaloMed Wins
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-SaloMed works because every side of the network gets something valuable.
+### Backend
 
-**For users:** SaloMed turns ordinary saving into protected health readiness. Families can set aside money for healthcare, OFWs can send health support with proof, and patients can pay approved hospitals, clinics, and pharmacies without wondering where the money went.
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
 
-**For healthcare partners:** SaloMed brings payment-ready patients. Providers get clearer settlement records, fewer unpaid bills, and a direct channel to families and remittance senders who are already preparing for care.
+### Full Stack With Docker
 
-**For SaloMed as a business:** The network can monetize through provider-side service fees, partner portal SaaS, sponsored health vault programs, employer and community health savings programs, and future regulated Salo Support partnerships. The MVP starts with the highest-pain wedge: family healthcare savings and OFW health padala.
-
-**For the market:** The pattern is bigger than the Philippines. Any high-remittance, high-out-of-pocket healthcare market needs health money that is easy to fund, easy to send, transparent to verify, and reserved for real medical use.
+```bash
+docker compose up --build
+```
 
 ## Tech Stack
 
@@ -217,6 +240,80 @@ Required deployment secrets:
 | `VERCEL_DEPLOY_HOOK_URL` | Triggers frontend deployment on Vercel |
 | `STELLAR_DEPLOY_SECRET_KEY` | Testnet signer for manual contract releases |
 
+## Demo Flow
+
+1. **Onboarding:** user learns that SaloMed is a purpose-bound health alkansya (health piggy bank).
+2. **Vault:** user sees their health balance in PHP, with XLM available as an alternate view.
+3. **Top Up:** user adds funds through local currency, InstaPay via PDAX, or Freighter flow.
+4. **Payment:** user pays a whitelisted hospital, clinic, or pharmacy.
+5. **Healthcare Remittance:** sender transfers health support to a loved one's SaloMed Vault.
+6. **Transactions:** user opens transaction details to see source, recipient, amount, XLM equivalent, and verification context.
+7. **Salo:** user requests health bill support if their vault is short.
+8. **Provider Portal:** approved provider views incoming SaloMed activity.
+9. **Admin Console:** SaloMed reviewer approves, rejects, and releases Salo support requests.
+
+## Escrow Lifecycle
+
+SaloMed models a protected healthcare escrow flow:
+
+1. **Deposit:** funds are credited to the user's SaloMed Vault.
+2. **Reserve:** the balance is set aside for healthcare use and separated from casual spending.
+3. **Verification:** the recipient must be an approved healthcare provider.
+4. **Payment:** funds move only when the payment target passes the provider check.
+5. **Record:** transaction history and network verification details are stored for transparency.
+6. **Reward Signal:** eligible healthcare payments earn SaloPoints that influence the user's Salo tier.
+
+## Problem
+
+**"Ang sakit na nga, mas masakit pa sa bulsa." (Being sick already hurts, and it hurts even more financially.)**
+
+For many Filipino families, the pain of illness starts before the diagnosis. It starts when money meant for medicine is slowly pulled into groceries, bills, urgent favors, school needs, and daily survival, until a real medical emergency arrives and there is nothing left to use.
+
+In the Philippines, this is not rare. Only 3 in 10 adults have enough savings to survive a financial shock (BSP, 2025). In Q4 2024, just 25.6% of families reported having any money left to save at all (BSP). Healthcare is paid directly from household cash, and when that cash runs out, families borrow.
+
+Out-of-pocket payments still account for 44.4% of total health expenditure in the Philippines (DOH National Health Accounts, 2023), and many families fall back on borrowing when hospital costs exceed what they saved. One illness becomes two crises: medical and financial.
+
+SaloMed exists for that moment: when a family tried to prepare, but the money did not stay protected for health.
+
+Remittances carry the same pain. In 2024, 2.19 million Overseas Filipino Workers (OFWs) sent a record $38.34 billion home (PSA/BSP). A parent abroad may send money for medicine. A sibling in Manila may send money for a checkup. But once the money arrives, there is no reliable proof that it was actually used for healthcare. **"Pampa-checkup sana, pero nagastos sa iba." (It was meant for a checkup, but it was spent elsewhere.)**
+
+No mainstream wallet treats health money differently from everyday money. SaloMed starts in the Philippines, but the problem is universal: any family in a high-remittance, high-out-of-pocket healthcare market needs money that is easy to fund, easy to send, easy to use at real providers, and reserved for medical use.
+
+## The Vision
+
+SaloMed starts in the Philippines because the pain is obvious: high out-of-pocket healthcare costs, strong family remittance behavior, and a familiar e-wallet culture. But the deeper problem is not uniquely Filipino.
+
+Across APAC and other emerging markets, families face the same pattern: limited savings, medical bills paid directly from household cash, relatives sending support from far away, and no guarantee that health money stays reserved for health.
+
+The first users are:
+
+* **Family savers** who want a health fund that cannot be casually drained.
+* **OFWs and family supporters** who send money home for medical needs and want proof it stays dedicated to healthcare.
+* **Hospitals, clinics, and pharmacies** that benefit when patients arrive with pre-funded, settlement-ready health wallets.
+
+SaloMed's long-term vision is to become a local finance access layer for purpose-bound healthcare money:
+
+* personal and family health savings,
+* domestic and cross-border healthcare remittances,
+* hospital, clinic, and pharmacy payment networks,
+* employer and community health support,
+* transparent medical aid distribution,
+* regulated short-term gap funding for approved health expenses.
+
+The first market is the Philippines. The problem is universal.
+
+## Why SaloMed Wins
+
+SaloMed works because every side of the network gets something valuable.
+
+**For users:** SaloMed turns ordinary saving into protected health readiness. Families can set aside money for healthcare, OFWs can send health support with proof, and patients can pay approved hospitals, clinics, and pharmacies without wondering where the money went.
+
+**For healthcare partners:** SaloMed brings payment-ready patients. Providers get clearer settlement records, fewer unpaid bills, and a direct channel to families and remittance senders who are already preparing for care.
+
+**For SaloMed as a business:** The network can monetize through provider-side service fees, partner portal SaaS, sponsored health vault programs, employer and community health savings programs, and future regulated Salo Support partnerships. The MVP starts with the highest-pain wedge: family healthcare savings and OFW health padala.
+
+**For the market:** The pattern is bigger than the Philippines. Any high-remittance, high-out-of-pocket healthcare market needs health money that is easy to fund, easy to send, transparent to verify, and reserved for real medical use.
+
 ## Requirements Detail
 
 ### Technical Implementation and Stellar Usage
@@ -277,64 +374,5 @@ Key improvements already made from review and testing:
 3. **Provider and admin visibility:** transaction details, provider portal, and admin Salo review flows were added to reduce operational gaps.
 4. **More polished UX:** onboarding, top up modals, history cards, transaction details, and language behavior were refined for demo clarity.
 5. **Deployment readiness:** Render, Vercel, PostgreSQL, and GitHub Actions workflows were aligned for a stable hackathon deployment.
-
-## Demo Flow
-
-1. **Onboarding:** user learns that SaloMed is a purpose-bound health alkansya (health piggy bank).
-2. **Vault:** user sees their health balance in PHP, with XLM available as an alternate view.
-3. **Top Up:** user adds funds through local currency, InstaPay via PDAX, or Freighter flow.
-4. **Payment:** user pays a whitelisted hospital, clinic, or pharmacy.
-5. **Healthcare Remittance:** sender transfers health support to a loved one's SaloMed Vault.
-6. **Transactions:** user opens transaction details to see source, recipient, amount, XLM equivalent, and verification context.
-7. **Salo:** user requests health bill support if their vault is short.
-8. **Provider Portal:** approved provider views incoming SaloMed activity.
-9. **Admin Console:** SaloMed reviewer approves, rejects, and releases Salo support requests.
-
-## Escrow Lifecycle
-
-SaloMed models a protected healthcare escrow flow:
-
-1. **Deposit:** funds are credited to the user's SaloMed Vault.
-2. **Reserve:** the balance is set aside for healthcare use and separated from casual spending.
-3. **Verification:** the recipient must be an approved healthcare provider.
-4. **Payment:** funds move only when the payment target passes the provider check.
-5. **Record:** transaction history and network verification details are stored for transparency.
-6. **Reward Signal:** eligible healthcare payments earn SaloPoints that influence the user's Salo tier.
-
-## Setup
-
-### Smart Contract
-
-```bash
-cd contracts/salomed
-cargo test --release
-cargo build --target wasm32v1-none --release
-```
-
-### Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-### Backend
-
-```bash
-cd backend
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-uvicorn main:app --reload
-```
-
-### Full Stack With Docker
-
-```bash
-docker compose up --build
-```
-
----
 
 *SaloMed: Pondong protektado, kalusugan mo'y salo.*
